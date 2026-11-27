@@ -1,22 +1,23 @@
 # mehmet-sprite-agent
 
-Fly.io Sprite üzerinde çalışan küçük bir kişisel ajan. Mehmet'in Hacksgiving katılım hazırlığı için yapıldı.
+A small personal agent running on a Fly.io Sprite, built for Mehmet's Hacksgiving entry.
 
-**Canlı demo:** https://mehmet-agent-b6222.sprites.app
+**Live demo:** https://mehmet-agent-b6222.sprites.app
 
-## Ne yapar?
+## What it does
 
-- Web sayfasından görev, soru, not veya hatırlatma kabul eder.
-- Kayıtları Sprite'ın kendi diskinde `notes.json` dosyasında saklar; Sprite uyuyup uyansa da kayıtlar kalır.
-- Basit kurallarla yanıt verir (ör. "kaç not var?" sorusuna kayıt sayısını söyler).
-- Sprites konektör ağ geçidini (`/v1/gateway/list`) çağırıp bağlı konektörleri sayfada gösterir; GitHub konektörü bağlıysa kullanıcı bilgisini de gösterir.
+- Accepts tasks, questions, notes, and reminders from a polished web page with sample prompt chips.
+- Stores records in `notes.json` on the Sprite's own disk, so they survive sleep/wake cycles.
+- Replies with simple rules (for example, "How many notes do I have?" returns the record count).
+- Calls the Sprites connector gateway (`/v1/gateway/list`) and shows the connected GitHub connector, including the GitHub username and public repository count.
+- Responsive, mobile-friendly UI with subtle transitions and reduced-motion support.
 
-## Çalıştırma
+## Run it
 
-Tek dosya, yalnızca Python standart kütüphanesi:
+Single file, Python standard library only:
 
 ```bash
-python3 agent.py   # PORT ortam değişkeniyle port değiştirilebilir (varsayılan 8080)
+python3 agent.py   # set PORT to change the port (default 8080)
 ```
 
-Sprite üzerinde `agent` servisi olarak çalışır ve Sprite URL'si üzerinden herkese açık sunulur.
+On the Sprite it runs as the `agent` service and is served publicly through the Sprite URL.
