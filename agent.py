@@ -30,7 +30,7 @@ def connector_html():
         if isinstance(data, list):
             items = data
         elif isinstance(data, dict):
-            items = data.get("connectors") or data.get("items") or []
+            items = data.get("connections") or data.get("connectors") or data.get("items") or []
         else:
             items = []
         out += "<p>Bağlı konektör sayısı: %d</p>" % len(items)
