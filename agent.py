@@ -73,7 +73,7 @@ class H(BaseHTTPRequestHandler):
         if not rows:
             rows = "<li>Henüz kayıt yok.</li>"
         body = """<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Mehmet'in Sprite Ajanı</title>
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.5}input,select,button{font-size:16px;padding:8px}input{width:65%}section{border:1px solid #ddd;border-radius:12px;padding:16px;margin:16px 0}</style></head><body>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.5}input,select,button{font-size:16px;padding:8px}input{width:420px}section{border:1px solid #ddd;border-radius:12px;padding:16px;margin:16px 0}</style></head><body>
 <h1>Mehmet'in Sprite Ajanı</h1><p>Bu küçük kişisel ajan bir Fly.io Sprite üzerinde çalışıyor. Görev, soru, not veya hatırlatma bırak; kayıtlar Sprite'ın diskinde saklanır.</p>
 <section><h2>Sprites konektörü</h2>%s</section>
 <section><h2>Ajan yanıtı</h2><p>%s</p></section>
